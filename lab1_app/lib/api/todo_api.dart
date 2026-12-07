@@ -21,7 +21,6 @@ Future<T> withRetry<T>(Future<T> Function() op) async {
       await Future.delayed(Duration(milliseconds: delayMilliseconds));
     }
   }
-
 throw Exception("Unexpected error");
 }
 
